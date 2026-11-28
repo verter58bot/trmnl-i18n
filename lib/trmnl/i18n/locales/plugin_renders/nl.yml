@@ -2,19 +2,19 @@
 nl:
   renders:
     and_x_more_prefix: En nog
-    and_x_more_suffix: more
+    and_x_more_suffix: meer
     calendars:
-      no_upcoming_events: No upcoming events
-      no_events_today: No events today
-      all_day: all-day
-      upcoming_events: Upcoming Events
+      no_upcoming_events: Geen komende afspraken
+      no_events_today: Vandaag geen afspraken
+      all_day: hele dag
+      upcoming_events: Komende afspraken
     days_left_year:
       title: Dagen over dit jaar
       days_passed: Verstreken dagen
       days_left: Resterende dagen
       board:
-        days_gone: days gone
-        to_go: to go
+        days_gone: dagen voorbij
+        to_go: nog te gaan
     lunar_calendar:
       title: Maankalender
       age: Maanleeftijd
@@ -36,65 +36,65 @@ nl:
     netatmo_weather_station:
       title: Netatmo Weather
       title_short: Netatmo
-      indoor_temp: Indoor Temp.
-      indoor_temp_short: Indoor
-      outdoor_temp: Outdoor Temp.
-      outdoor_temp_short: Outdoor
-      indoor_humidity: Indoor Humidity
-      indoor_humidity_short: Indoor Hum.
-      outdoor_humidity: Outdoor Humidity
-      outdoor_humidity_short: Out. Hum.
+      indoor_temp: Temp. binnen
+      indoor_temp_short: Binnen
+      outdoor_temp: Temp. buiten
+      outdoor_temp_short: Buiten
+      indoor_humidity: Vochtigheid binnen
+      indoor_humidity_short: Vocht binnen
+      outdoor_humidity: Vochtigheid buiten
+      outdoor_humidity_short: Vocht buiten
       co2: CO₂
       co2_ppm: CO₂ ppm
-      pressure: Pressure
-      noise: Noise
+      pressure: Luchtdruk
+      noise: Geluid
       min_max: Min/Max
-      feels: Feels
-      rain: Rain
+      feels: Gevoel
+      rain: Regen
       wind: Wind
-      gust: Gust
+      gust: Windstoot
       default_station_name: Netatmo Station
-      default_outdoor_module: Outdoor Temp.
-      default_indoor_module: Indoor
-      trends_title: "%{metric} Trends"
+      default_outdoor_module: Temp. buiten
+      default_indoor_module: Binnen
+      trends_title: "Trends %{metric}"
       trends_title_short: Trends
-      temperature_trends: Temperature Trends
-      temperature_trends_short: Temp Trends
-      outdoor_now: Outdoor Now
-      indoor_now: Indoor Now
-      now: Now
-      low_high_24h: 24h Low / High
-      average_24h: 24h Average
-      outdoor: Outdoor
-      indoor: Indoor
-      rain_gauge_not_connected: Rain gauge not connected
-      wind_gauge_not_connected: Wind gauge not connected
-      no_rain_gauge: No rain gauge
-      no_wind_gauge: No wind gauge
-      add_module_hint: Add the optional %{module} module to see this data
-      range_24h: 24h Range
+      temperature_trends: Temperatuurtrends
+      temperature_trends_short: Temp. trends
+      outdoor_now: Buiten nu
+      indoor_now: Binnen nu
+      now: Nu
+      low_high_24h: 24u min / max
+      average_24h: 24u gemiddelde
+      outdoor: Buiten
+      indoor: Binnen
+      rain_gauge_not_connected: Regenmeter niet verbonden
+      wind_gauge_not_connected: Windmeter niet verbonden
+      no_rain_gauge: Geen regenmeter
+      no_wind_gauge: Geen windmeter
+      add_module_hint: Voeg de optionele module %{module} toe om deze gegevens te zien
+      range_24h: 24u bereik
       conditions:
-        hot_humid: Hot & Humid
-        hot_dry: Hot & Dry
-        mild_humid: Mild & Humid
-        pleasant: Pleasant
-        cool_humid: Cool & Humid
-        cool_dry: Cool & Dry
-        no_data: No data
+        hot_humid: Heet & vochtig
+        hot_dry: Heet & droog
+        mild_humid: Zacht & vochtig
+        pleasant: Aangenaam
+        cool_humid: Koel & vochtig
+        cool_dry: Koel & droog
+        no_data: Geen gegevens
       errors:
-        missing_access_token: Missing access token. Please reconnect your Netatmo account.
-        no_station_selected: No weather station selected. Please choose a station in settings.
-        connection_failed: Unable to connect to Netatmo station. Please check your internet connection.
-        data_retrieval_failed: Unable to retrieve weather data. Please try again later.
-        session_expired: Session expired. Please reconnect your Netatmo account in settings.
-        indoor_module_missing: Selected indoor module not found. Please reconfigure in settings.
+        missing_access_token: Toegangstoken ontbreekt. Verbind je Netatmo-account opnieuw.
+        no_station_selected: Geen weerstation geselecteerd. Kies een station in de instellingen.
+        connection_failed: Kan geen verbinding maken met het Netatmo-station. Controleer je internetverbinding.
+        data_retrieval_failed: Kan weergegevens niet ophalen. Probeer het later opnieuw.
+        session_expired: Sessie verlopen. Verbind je Netatmo-account opnieuw in de instellingen.
+        indoor_module_missing: Geselecteerde binnenmodule niet gevonden. Stel opnieuw in via de instellingen.
     parcel:
       delivery_by: Levering door
       empty: Er zijn geen leveringen
       errors:
-        api: Parcel API error
-        http: HTTP error %{code}
-        internal: Internal error
+        api: Parcel API-fout
+        http: HTTP-fout %{code}
+        internal: Interne fout
       filter_modes:
         active:
           one: Actieve Levering
@@ -116,8 +116,8 @@ nl:
       today: Vandaag
       tomorrow: Morgen
       board:
-        delivering: delivering
-        in_transit: in transit
+        delivering: wordt bezorgd
+        in_transit: onderweg
     weather:
       title: Weer
       temperature: Temperatuur
@@ -129,31 +129,31 @@ nl:
       right_now: Op dit moment
       today: Vandaag
       tomorrow: Morgen
-      low_high_short: L/H
+      low_high_short: Min/Max
       uv_short: UV
       max: Max
       tempest:
         conditions:
-          clear: Clear
-          cloudy: Cloudy
-          extreme_rain: Extreme Rain
-          foggy: Foggy
-          heavy_rain: Heavy Rain
-          light_rain: Light Rain
-          moderate_rain: Moderate Rain
-          partly_cloudy: Partly Cloudy
-          rain_likely: Rain Likely
-          rain_possible: Rain Possible
-          snow: Snow
-          snow_likely: Snow Likely
-          snow_possible: Snow Possible
-          thunderstorms_likely: Thunderstorms Likely
-          thunderstorms_possible: Thunderstorms Possible
-          very_heavy_rain: Very Heavy Rain
-          very_light_rain: Very Light Rain
-          windy: Windy
-          wintry_mix_likely: Wintry Mix Likely
-          wintry_mix_possible: Wintry Mix Possible
+          clear: Helder
+          cloudy: Bewolkt
+          extreme_rain: Extreme Regen
+          foggy: Mistig
+          heavy_rain: Zware Regen
+          light_rain: Lichte Regen
+          moderate_rain: Matige Regen
+          partly_cloudy: Deels Bewolkt
+          rain_likely: Regen Waarschijnlijk
+          rain_possible: Regen Mogelijk
+          snow: Sneeuw
+          snow_likely: Sneeuw Waarschijnlijk
+          snow_possible: Sneeuw Mogelijk
+          thunderstorms_likely: Onweer Waarschijnlijk
+          thunderstorms_possible: Onweer Mogelijk
+          very_heavy_rain: Zeer Zware Regen
+          very_light_rain: Zeer Lichte Regen
+          windy: Winderig
+          wintry_mix_likely: Winterse Neerslag Waarschijnlijk
+          wintry_mix_possible: Winterse Neerslag Mogelijk
       weatherapi:
         uv:
           low: Zwak
@@ -306,531 +306,531 @@ nl:
         - code: 1282
           day: Onweer & Sneeuw
           night: Onweer & Sneeuw
-      dew_point: Dew Point
-      dew_point_short: Dew Pt
-      precip_chance: Chance
+      dew_point: Dauwpunt
+      dew_point_short: Dauwpt.
+      precip_chance: Kans
     place_of_the_day:
-      title: Place of the Day
+      title: Plek van de dag
       wikipedia_credit: Wikipedia CC BY-SA
       type: Type
-      population: Population
-      coordinates: Coordinates
-      founded: Founded
-      elevation: Elevation
-      area: Area
-      local_time: Local time
-      year_bc: "%{count} BC"
+      population: Inwoners
+      coordinates: Coördinaten
+      founded: Gesticht
+      elevation: Hoogte
+      area: Oppervlakte
+      local_time: Lokale tijd
+      year_bc: "%{count} v.Chr."
       metres: "%{count} m"
       square_km: "%{count} km²"
-      city: City
+      city: Stad
       wonder: Wonder
     welcome:
       title: Welkom
       greeting: Hallo, %{name}
       greeting_blank: Hallo
     homey:
-      'on': 'On'
-      'off': 'Off'
+      'on': 'Aan'
+      'off': 'Uit'
       offline: Offline
-      all_offline: Every device is offline
+      all_offline: Alle apparaten zijn offline
       all_offline_hint:
-        one: One device is unreachable
-        other: All %{count} devices are unreachable
+        one: Eén apparaat is onbereikbaar
+        other: Alle %{count} apparaten zijn onbereikbaar
       batteries_healthy:
-        one: Battery
-        other: Batteries
+        one: Batterij
+        other: Batterijen
       batteries_low:
-        one: Needs a cell
-        other: Need a cell
-      no_batteries: No batteries to watch
-      no_batteries_hint: Nothing here reports a battery level
-      insights: Insights
-      no_chart: No chart
-      no_insights: No series pushed yet
-      no_insights_hint: A Homey app can push an Insights log to chart here
-      no_devices: Waiting for your first devices
-      no_devices_hint: They appear after the first push or cloud sync
-      state: State
-      closed: Closed
+        one: Heeft een batterij nodig
+        other: Hebben een batterij nodig
+      no_batteries: Geen batterijen om te volgen
+      no_batteries_hint: Niets hier meldt een batterijniveau
+      insights: Inzichten
+      no_chart: Geen grafiek
+      no_insights: Nog geen reeksen doorgestuurd
+      no_insights_hint: Een Homey-app kan een Inzichten-log doorsturen om hier te tonen
+      no_devices: Wachten op je eerste apparaten
+      no_devices_hint: Ze verschijnen na de eerste push of cloudsynchronisatie
+      state: Status
+      closed: Gesloten
       open: Open
-      locked: Locked
-      unlocked: Unlocked
+      locked: Vergrendeld
+      unlocked: Ontgrendeld
       errors:
-        choose_homey: Choose which Homey to display in plugin settings.
-        connect: Connect your Homey account, or push a snapshot from a Homey app — in plugin settings.
-        session_expired: Your Homey session expired. Please reconnect in plugin settings.
-        unreachable: Unable to reach Homey right now. Please try again shortly.
+        choose_homey: Kies in de plugininstellingen welke Homey je wilt tonen.
+        connect: Verbind je Homey-account, of push een snapshot vanuit een Homey-app — in de plugininstellingen.
+        session_expired: Je Homey-sessie is verlopen. Verbind opnieuw in de plugininstellingen.
+        unreachable: Homey is nu niet bereikbaar. Probeer het zo meteen opnieuw.
     mazevo:
-      in_use: In use
-      available: Available
-      available_until: Available until %{time}
-      available_all_day: Available for the rest of the day
-      coming_up: Coming up
-      later_today: Later today
-      nothing_later: Nothing else today
-      earlier_today: Earlier today
-      no_bookings: No bookings today
-      private_booking: Private booking
+      in_use: In gebruik
+      available: Beschikbaar
+      available_until: Beschikbaar tot %{time}
+      available_all_day: De rest van de dag beschikbaar
+      coming_up: Hierna
+      later_today: Later vandaag
+      nothing_later: Verder niets vandaag
+      earlier_today: Eerder vandaag
+      no_bookings: Vandaag geen boekingen
+      private_booking: Privéboeking
       time_range: "%{start} – %{end}"
-      updated_at: Updated %{time}
+      updated_at: Bijgewerkt %{time}
     ai_dashboard:
       out_of_credit:
-        title: Out of AI credit
-        description: Subscribe to TRMNL+ for AI credits, or top up your account to use this plugin.
-        own_api_key_off: Or turn on "Use my own AI key" in this dashboard's settings.
+        title: AI-tegoed op
+        description: Abonneer je op TRMNL+ voor AI-tegoed, of laad je account op om deze plugin te gebruiken.
+        own_api_key_off: Of zet "Eigen AI-sleutel gebruiken" aan in de instellingen van dit dashboard.
       ai_key_refused:
-        title: Your AI provider refused your key
+        title: Je AI-provider heeft je sleutel geweigerd
     days_left_until:
-      today: 'Today: %{date}'
-      target: 'Target: %{date}'
-      title: Days Left Until...
+      today: 'Vandaag: %{date}'
+      target: 'Doel: %{date}'
+      title: Dagen tot...
     home_assistant:
-      no_area: No area
-      lights_on: Lights on
-      unlocked: Unlocked
+      no_area: Geen ruimte
+      lights_on: Lampen aan
+      unlocked: Ontgrendeld
       open: Open
-      no_entities: Nothing to show yet
-      no_entities_hint: Pick entities in Home Assistant to show them here
-      no_message: No messages yet
-      no_message_hint: Messages from Home Assistant show here
+      no_entities: Nog niets om te tonen
+      no_entities_hint: Kies entiteiten in Home Assistant om ze hier te tonen
+      no_message: Nog geen berichten
+      no_message_hint: Berichten van Home Assistant verschijnen hier
       states:
-        'on': 'On'
-        'off': 'Off'
+        'on': 'Aan'
+        'off': 'Uit'
         open: Open
-        closed: Closed
-        locked: Locked
-        unlocked: Unlocked
-        detected: Detected
-        clear: Clear
-        home: Home
-        away: Away
-        wet: Wet
-        dry: Dry
-        playing: Playing
-        paused: Paused
-        idle: Idle
-        unavailable: Unavailable
+        closed: Gesloten
+        locked: Vergrendeld
+        unlocked: Ontgrendeld
+        detected: Gedetecteerd
+        clear: Vrij
+        home: Thuis
+        away: Afwezig
+        wet: Nat
+        dry: Droog
+        playing: Afspelen
+        paused: Gepauzeerd
+        idle: Inactief
+        unavailable: Niet beschikbaar
     mashup:
-      empty_slot_message: Please add a plugin to this mashup.
-      empty_slot_title: Empty Slot
-      failed_message: Something went wrong with the %{plugin} plugin. Please check your plugin settings or contact support for help.
-      failed_title: Mashup Generation Failed
-      paused_message: The %{plugin} plugin was paused after repeated render errors. Fix its settings and reset its health to resume.
-      paused_title: Plugin Paused
+      empty_slot_message: Voeg een plugin toe aan deze mashup.
+      empty_slot_title: Lege plek
+      failed_message: Er ging iets mis met de plugin %{plugin}. Controleer je plugininstellingen of neem contact op met support voor hulp.
+      failed_title: Mashup maken mislukt
+      paused_message: De plugin %{plugin} is gepauzeerd na herhaalde renderfouten. Pas de instellingen aan en reset de status om door te gaan.
+      paused_title: Plugin gepauzeerd
     notion:
-      untitled: Untitled
-      database_view: Database view
-      empty_description: Check your Notion configuration and try again
-      empty_description_short: Check your Notion configuration
-      empty_description_xshort: Check config
-      empty_title: No Content Available
-      empty_title_short: No Content
-      error_title: Notion Error
-      error_title_short: Error
-      image: Image
-      image_placeholder: Image placeholder
+      untitled: Zonder titel
+      database_view: Databaseweergave
+      empty_description: Controleer je Notion-configuratie en probeer het opnieuw
+      empty_description_short: Controleer je Notion-configuratie
+      empty_description_xshort: Controleer config
+      empty_title: Geen inhoud beschikbaar
+      empty_title_short: Geen inhoud
+      error_title: Notion-fout
+      error_title_short: Fout
+      image: Afbeelding
+      image_placeholder: Plaatshouder afbeelding
     rss_feed:
-      no_content: No Content
-      parse_error_message: 'Message: %{message}'
-      parse_error_title: Error while parsing RSS content
-      response_code: 'Response Code: %{code}'
-      title: RSS Feed
+      no_content: Geen inhoud
+      parse_error_message: 'Bericht: %{message}'
+      parse_error_title: Fout bij het verwerken van RSS-inhoud
+      response_code: 'Responscode: %{code}'
+      title: RSS-feed
     statuspage:
-      invalid_url: Invalid URL
-      unreachable: Could not be reached
-      last_incident: 'Last Incident: %{time}'
-      scheduled: 'Scheduled: %{date}'
-      title: Status Pages
+      invalid_url: Ongeldige URL
+      unreachable: Niet bereikbaar
+      last_incident: 'Laatste incident: %{time}'
+      scheduled: 'Gepland: %{date}'
+      title: Statuspagina's
     todoist:
       groups:
-        no_date: No date
-        no_deadline: No deadline
-        no_label: No label
-        overdue: Overdue
-        priority: Priority %{priority}
+        no_date: Geen datum
+        no_deadline: Geen deadline
+        no_label: Geen label
+        overdue: Verlopen
+        priority: Prioriteit %{priority}
     apple_photos:
-      setup_album: Please set up your album.
+      setup_album: Stel je album in.
     asana:
-      due: due %{date}
+      due: voor %{date}
     beehiiv:
-      click_rate: Click Rate
-      clicks: Clicks
-      open: Open
-      open_rate: Open Rate
-      recipients: Recipients
-      spam_complaints: Spam Complaints
-      subject: Subject
-      unsubscribes: Unsubscribes
+      click_rate: Klikpercentage
+      clicks: Klikken
+      open: Geopend
+      open_rate: Openpercentage
+      recipients: Ontvangers
+      spam_complaints: Spamklachten
+      subject: Onderwerp
+      unsubscribes: Uitschrijvingen
     bible_verses:
-      daily_scripture: Daily Scripture
-      word_of_god: Word of God
+      daily_scripture: Bijbeltekst van de dag
+      word_of_god: Woord van God
     bitcoin_wallet_balance:
-      change_7_days: 7 day change
-      change_90_days: 90 day change
-      title: Bitcoin Wallet
+      change_7_days: 7-daagse wijziging
+      change_90_days: 90-daagse wijziging
+      title: Bitcoin-wallet
     changelog:
-      title: TRMNL News
+      title: TRMNL-nieuws
     clicky:
       metrics:
-        mins_on_page: Mins On Page
-        pageviews: Pageviews
-        visitors: Visitors
+        mins_on_page: Min. op pagina
+        pageviews: Paginaweergaven
+        visitors: Bezoekers
     close:
       via: via %{user}
     coinmarketcap:
-      daily_change: Daily Change
+      daily_change: Dagelijkse wijziging
     convertkit_analytics:
-      account_dashboard: Account dashboard
-      click_rate: Click rate
-      clicks: Clicks
-      metric: Metric
-      open_rate: Open rate
-      products_sold: Products Sold
-      recipients: Recipients
+      account_dashboard: Accountdashboard
+      click_rate: Klikpercentage
+      clicks: Klikken
+      metric: Meetwaarde
+      open_rate: Openpercentage
+      products_sold: Verkochte producten
+      recipients: Ontvangers
       status: Status
-      subscribers: Subscribers
-      unsubscribes: Unsubscribes
-      value: Value
+      subscribers: Abonnees
+      unsubscribes: Uitschrijvingen
+      value: Waarde
     days_left_retirement:
-      progress: Progress
-      title: Progress To Retirement
-      weeks_left: Weeks left
+      progress: Voortgang
+      title: Voortgang naar pensioen
+      weeks_left: Resterende weken
     days_since:
-      start_date: Start Date
-      title: Days Since...
+      start_date: Startdatum
+      title: Dagen sinds...
     dropbox_photo_album:
-      add_images: Please add images to your Dropbox account under /Apps/usetrmnl.com
+      add_images: Voeg afbeeldingen toe aan je Dropbox-account onder /Apps/usetrmnl.com
     eight_sleep:
-      deep_sleep: Deep Sleep
-      quality: Quality
+      deep_sleep: Diepe slaap
+      quality: Kwaliteit
       ratings:
-        fair: Fair
-        good: Good
-        low: Low
-        pay_attention: Pay Attention
-      rem_sleep: REM Sleep
-      sleep_duration: Sleep Duration
-      snoring: Snoring
-      time_to_sleep: Time to Sleep
+        fair: Redelijk
+        good: Goed
+        low: Laag
+        pay_attention: Let op
+      rem_sleep: REM-slaap
+      sleep_duration: Slaapduur
+      snoring: Snurken
+      time_to_sleep: Inslaaptijd
     email_meter:
-      average_response_time: Avg Response Time
-      messages_received: Messages Received
-      messages_sent: Messages Sent
-      recipients: Recipients
-      senders: Senders
+      average_response_time: Gem. reactietijd
+      messages_received: Ontvangen berichten
+      messages_sent: Verzonden berichten
+      recipients: Ontvangers
+      senders: Afzenders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: "%{instance} (bijgewerkt %{time})"
+      no_production_today: Vandaag nog geen productiegegevens
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: Batterij
+        battery_charge: Batterij · %{percent}%
+        consumed: Verbruikt
+        current_power: Produceert nu
+        exported: Teruggeleverd
+        grid_dependence: Netafhankelijkheid
+        imported: Afgenomen
+        lifetime: Totaal
+        net_export: Netto teruglevering
+        net_import: Netto afname
+        peak_power: Piek vandaag
+        produced: Geproduceerd
+        solar_offset: Zonnecompensatie
     ethereum_wallet_balance:
-      change_7_days: 7 day change
-      change_90_days: 90 day change
-      title: Ethereum Wallet
+      change_7_days: 7-daagse wijziging
+      change_90_days: 90-daagse wijziging
+      title: Ethereum-wallet
     etsy:
       average_order_value_short: AOV
-      data_unavailable: Etsy data unavailable
-      fulfilled_orders: Fulfilled Orders
-      pending_orders: Pending Orders
+      data_unavailable: Etsy-gegevens niet beschikbaar
+      fulfilled_orders: Afgehandelde bestellingen
+      pending_orders: Openstaande bestellingen
       periods:
-        comparison: Comparison
-        current: Current
-      total_sales: Total Sales
+        comparison: Vergelijking
+        current: Huidig
+      total_sales: Totale verkoop
     fera:
-      average_rating: Avg. Rating
-      products: Products
-      reviews: Reviews
-      verified: Verified
+      average_rating: Gem. score
+      products: Producten
+      reviews: Beoordelingen
+      verified: Geverifieerd
     gaffa:
-      no_articles: No articles yet
-      waiting_for_feed: Waiting for Gaffa to process your news feed...
+      no_articles: Nog geen artikelen
+      waiting_for_feed: Wachten tot Gaffa je nieuwsfeed verwerkt...
     github_commit_graph:
-      average_per_day: Average per day
-      contributions: Contributions
-      contributions_last_year: Contributions in last year
-      current_streak: Current streak
-      longest_streak: Longest streak
-      most_in_a_day: Most in a day
+      average_per_day: Gemiddelde per dag
+      contributions: Bijdragen
+      contributions_last_year: Bijdragen in het afgelopen jaar
+      current_streak: Huidige reeks
+      longest_streak: Langste reeks
+      most_in_a_day: Meeste op één dag
       board:
-        per_day: "/ day"
-        per_year: "/ year"
+        per_day: "/ dag"
+        per_year: "/ jaar"
     github_commits:
-      title: Recent Commits
+      title: Recente commits
     github_contributor_summary:
-      commits_last_week: Commits Last Week
-      last_week: Last Week
-      lifetime: Lifetime
-      lifetime_commits: Lifetime Commits
-      title: Contributors Summary
-      user: User
+      commits_last_week: Commits vorige week
+      last_week: Vorige week
+      lifetime: Totaal
+      lifetime_commits: Totaal aantal commits
+      title: Overzicht bijdragers
+      user: Gebruiker
     google_photos:
       expired:
-        message: Google access expired. Reselect your photos in plugin settings.
-        title: Photos Need Reselecting
+        message: Google-toegang verlopen. Kies je foto's opnieuw in de plugininstellingen.
+        title: Foto's opnieuw kiezen
       not_connected:
-        message: Pick photos in plugin settings to get started.
-        title: No Photos Selected
+        message: Kies foto's in de plugininstellingen om te beginnen.
+        title: Geen foto's gekozen
       reconnect:
-        message: Your Google account needs reconnecting in plugin settings.
-        title: Reconnect Google
+        message: Je Google-account moet opnieuw worden verbonden in de plugininstellingen.
+        title: Google opnieuw verbinden
     gumroad_analytics:
-      sales_count: Sales Count
-      sales_value: Sales Value
+      sales_count: Aantal verkopen
+      sales_value: Verkoopbedrag
     hacker_news:
-      by: by %{author}
+      by: door %{author}
       votes:
-        one: "%{score} vote"
-        other: "%{score} votes"
+        one: "%{score} stem"
+        other: "%{score} stemmen"
     home_assistant_screenshot:
-      no_image: No Image
-      upload_screenshot: Upload a screenshot from Home Assistant.
+      no_image: Geen afbeelding
+      upload_screenshot: Upload een screenshot van Home Assistant.
     hubspot:
       via: via %{user}
     huckleberry:
-      awake: Awake
-      since: since %{time}
-      sleeping: Sleeping
+      awake: Wakker
+      since: sinds %{time}
+      sleeping: Slaapt
     kickstarter:
-      from_country: from %{country}
-      funded: "%{amount} funded"
+      from_country: uit %{country}
+      funded: "%{amount} gefinancierd"
     letterboxd:
       empty:
-        diary: No diary entries yet. Log a film on Letterboxd to see it here.
-        friends: No recent activity from people you follow.
-      rewatch: rewatch
+        diary: Nog geen dagboekitems. Log een film op Letterboxd om die hier te zien.
+        friends: Geen recente activiteit van mensen die je volgt.
+      rewatch: opnieuw gekeken
     linkedin_page:
       metrics:
-        clicks: Clicks
-        comments: Comments
-        engagement_rate: Engagement Rate
-        followers: Followers
-        impressions: Impressions
-        new_followers: New Followers
-        reactions: Reactions
-        shares: Shares
+        clicks: Klikken
+        comments: Opmerkingen
+        engagement_rate: Betrokkenheid
+        followers: Volgers
+        impressions: Vertoningen
+        new_followers: Nieuwe volgers
+        reactions: Reacties
+        shares: Gedeeld
       chart_labels:
-        clicks: Clicks
-        engagement_rate: Engagement Rate
-        impressions: Impressions
-        new_followers: New Followers
+        clicks: Klikken
+        engagement_rate: Betrokkenheid
+        impressions: Vertoningen
+        new_followers: Nieuwe volgers
     lunch_money:
-      assets: Assets
-      liabilities: Liabilities
+      assets: Bezittingen
+      liabilities: Schulden
       month_change:
-        one: "%{count}-Month Change"
-        other: "%{count}-Month Change"
-      net_worth: Net Worth
+        one: "Wijziging over %{count} maand"
+        other: "Wijziging over %{count} maanden"
+      net_worth: Nettovermogen
     mailchimp_analytics:
-      clicks: Clicks
-      emails_sent: Emails Sent
-      growth_history: Mailchimp Growth History
-      hard_bounce: Hard Bounce
-      open_rate: Open Rate
-      soft_bounce: Soft Bounce
-      subscribers: Subscribers
-      unique_opens: Unique Opens
-      unsubscribers: Unsubscribers
+      clicks: Klikken
+      emails_sent: Verzonden e-mails
+      growth_history: Mailchimp-groei
+      hard_bounce: Harde bounce
+      open_rate: Openpercentage
+      soft_bounce: Zachte bounce
+      subscribers: Abonnees
+      unique_opens: Unieke opens
+      unsubscribers: Uitgeschreven
     managed_display:
       needs_setup:
-        description: Assign this device to a room in your TRMNL apps.
-        title: Set up this display
+        description: Wijs dit apparaat toe aan een ruimte in je TRMNL-apps.
+        title: Stel dit scherm in
     motivational_quote:
-      title: Motivational Quote
-      title_short: Quote of the day!
+      title: Motiverend citaat
+      title_short: Citaat van de dag!
     nano_banana_dashboard:
-      generation_failed: Generation Failed
+      generation_failed: Genereren mislukt
     poetry_today:
-      by_author: by %{author}
-      title: Poem of the Day
+      by_author: door %{author}
+      title: Gedicht van de dag
     polymarket:
       comments:
-        one: "%{comments} comment"
-        other: "%{comments} comments"
-      volume_bet: "%{volume} bet"
+        one: "%{comments} reactie"
+        other: "%{comments} reacties"
+      volume_bet: "%{volume} ingezet"
     postmark_analytics:
-      bounce_rate: Bounce Rate
-      bounced: Bounced
-      clicks: Clicks
-      emails_sent: Emails Sent
-      errors: Errors
-      open_rate: Open Rate
-      spam_complaints: Spam Complaints
-      unique_opens: Unique Opens
+      bounce_rate: Bouncepercentage
+      bounced: Gebounced
+      clicks: Klikken
+      emails_sent: Verzonden e-mails
+      errors: Fouten
+      open_rate: Openpercentage
+      spam_complaints: Spamklachten
+      unique_opens: Unieke opens
     private_plugin:
-      view_not_available: "%{view} view not available."
+      view_not_available: "Weergave %{view} niet beschikbaar."
     product_hunt:
       votes:
-        one: "%{votes} vote"
-        other: "%{votes} votes"
+        one: "%{votes} stem"
+        other: "%{votes} stemmen"
     profit_well:
-      active_customers: Active Customers
-      churned_customers: Churned Customers
-      new_churned_revenue: New Churned Revenue
-      new_customers: New Customers
-      new_recurring_revenue: New Recurring Revenue
-      recurring_revenue: Recurring Revenue
+      active_customers: Actieve klanten
+      churned_customers: Vertrokken klanten
+      new_churned_revenue: Nieuwe verloren omzet
+      new_customers: Nieuwe klanten
+      new_recurring_revenue: Nieuwe terugkerende omzet
+      recurring_revenue: Terugkerende omzet
     purpleair:
-      current_humidity: Current Humidity
-      current_temperature: Current Temperature
+      current_humidity: Huidige vochtigheid
+      current_temperature: Huidige temperatuur
     readwise:
-      by_author: by %{author}
+      by_author: door %{author}
     reddit:
       only_posts_available:
-        one: Only %{count} post available for this time period
-        other: Only %{count} posts available for this time period
+        one: Slechts %{count} post beschikbaar voor deze periode
+        other: Slechts %{count} posts beschikbaar voor deze periode
       sorted_posts: "%{sort} posts"
       via_author: via u/%{author}
       votes:
-        one: "%{votes} vote"
-        other: "%{votes} votes"
+        one: "%{votes} stem"
+        other: "%{votes} stemmen"
     salesforce:
       via_user: via %{user}
     shopify:
       aov: AOV
-      comparison: Comparison
-      current: Current
-      fulfilled_orders: Fulfilled Orders
-      pending_orders: Pending Orders
-      total_sales: Total Sales
+      comparison: Vergelijking
+      current: Huidig
+      fulfilled_orders: Afgehandelde bestellingen
+      pending_orders: Openstaande bestellingen
+      total_sales: Totale verkoop
       versus: "(vs %{amount})"
     shopping_list:
-      title: Shopping List
+      title: Boodschappenlijst
     square_pos:
-      total_payments: Total Payments
+      total_payments: Totale betalingen
     stock_price:
-      daily_change: Daily Change
-      title: Stock Prices
+      daily_change: Dagelijkse wijziging
+      title: Aandelenkoersen
     theme_sample:
-      all_components: All components
-      color_art: Color art
-      first_row: First row
-      gray_art: Gray art
-      gray_text: Gray text
-      item_description: Secondary description text sits here.
-      item_with_meta: Item with meta rail
+      all_components: Alle componenten
+      color_art: Kleurenafbeelding
+      first_row: Eerste rij
+      gray_art: Grijstintenafbeelding
+      gray_text: Grijze tekst
+      item_description: Hier staat secundaire beschrijvingstekst.
+      item_with_meta: Item met metakolom
       labels:
-        filled: Filled
-        gray: Gray
-        inverted: Inverted
-        outline: Outline
-        underlined: Underlined
-      progress_bar: Progress bar
-      progress_bar_small: Small, emphasis 2
-      progress_dots: Progress dots
-      red_text: Red text
-      second_row: Second row
-      table: Table
-      title: Theme Sample
-      value: Value
+        filled: Gevuld
+        gray: Grijs
+        inverted: Omgekeerd
+        outline: Omlijnd
+        underlined: Onderstreept
+      progress_bar: Voortgangsbalk
+      progress_bar_small: Klein, nadruk 2
+      progress_dots: Voortgangspunten
+      red_text: Rode tekst
+      second_row: Tweede rij
+      table: Tabel
+      title: Themavoorbeeld
+      value: Waarde
     todo_list:
-      title: Todo List
+      title: Takenlijst
     todolist:
-      due: due %{date}
-      no_tasks: No tasks to show
-      tasks: Tasks
+      due: voor %{date}
+      no_tasks: Geen taken om te tonen
+      tasks: Taken
     upcoming_movies:
-      release_date: 'Release Date: %{date}'
-      title: Movies
+      release_date: 'Releasedatum: %{date}'
+      title: Films
     webhook_image:
-      no_image: No Image
-      no_image_hint: Upload an image to display it here.
-      title: Webhook Image
+      no_image: Geen afbeelding
+      no_image_hint: Upload een afbeelding om die hier te tonen.
+      title: Webhook-afbeelding
     wiki_random_article:
-      article_of_the_day: Article of the day
+      article_of_the_day: Artikel van de dag
     withings:
-      average_suffix: " (%{value} avg)"
-      body_fat: Body-fat %
-      current_weight: Current Weight
-      daily_sleep_goal: Daily Sleep Goal
-      daily_step_goal: Daily Step Goal
-      hours: "%{hours} hrs"
-      hours_slept: Hours Slept
-      last_measurement: Last Measurement
-      muscle: Muscle %
-      sleep_efficiency: Sleep Efficiency
-      sleep_goal: Sleep Goal
-      sleep_score: Sleep Score
-      step_goal: Step Goal
-      steps_today: Steps Today
-      this_period: This Period
+      average_suffix: " (%{value} gem.)"
+      body_fat: Lichaamsvet %
+      current_weight: Huidig gewicht
+      daily_sleep_goal: Dagelijks slaapdoel
+      daily_step_goal: Dagelijks stappendoel
+      hours: "%{hours} uur"
+      hours_slept: Uren geslapen
+      last_measurement: Laatste meting
+      muscle: Spiermassa %
+      sleep_efficiency: Slaapefficiëntie
+      sleep_goal: Slaapdoel
+      sleep_score: Slaapscore
+      step_goal: Stappendoel
+      steps_today: Stappen vandaag
+      this_period: Deze periode
     workflowy:
-      no_items: No items to display
+      no_items: Geen items om te tonen
     youtube_analytics:
-      average_view_duration: Average View Duration
-      comments: Comments
-      hours: Hours
+      average_view_duration: Gem. kijkduur
+      comments: Reacties
+      hours: Uren
       likes: Likes
-      minutes: Minutes
-      shares: Shares
-      subscribers_gained: Subscribers Gained
-      view_through_rate: View Through Rate
-      views: Views
-      watched: "%{unit} Watched"
+      minutes: Minuten
+      shares: Gedeeld
+      subscribers_gained: Nieuwe abonnees
+      view_through_rate: Kijkpercentage
+      views: Weergaven
+      watched: "%{unit} bekeken"
       subscribers: Subscribers
       total_views: Total Views
     system_screens:
       byod_error:
-        title: License needed
-        message_html: To use this feature, you need a physical device<br>or a BYOD (Bring Your Own Device) license.
+        title: Licentie nodig
+        message_html: Om deze functie te gebruiken heb je een fysiek apparaat<br>of een BYOD-licentie (Bring Your Own Device) nodig.
       byod_trial_expired:
-        title: BYOD trial ended
-        message: Visit trmnl.com to convert your license and reactivate this device.
+        title: BYOD-proefperiode beëindigd
+        message: Ga naar trmnl.com om je licentie om te zetten en dit apparaat opnieuw te activeren.
       empty_state:
-        title: You're caught up!
-        message: Add more plugins to your playlist, or go enjoy the outdoors
+        title: Je bent helemaal bij!
+        message: Voeg meer plugins toe aan je afspeellijst, of ga lekker naar buiten
       identify:
-        message: Your Friendly ID
+        message: Je Friendly ID
       low_battery:
-        title: Low battery
-        message: Please charge your TRMNL
+        title: Batterij bijna leeg
+        message: Laad je TRMNL op
       mac_not_found:
-        title: MAC Address not registered
-        message: Visit trmnl.com/go/byod for next steps
+        title: MAC-adres niet geregistreerd
+        message: Ga naar trmnl.com/go/byod voor de volgende stappen
       mfa_reset:
-        title: New MFA code
+        title: Nieuwe MFA-code
       rate_limit:
-        title: Rate limit exceeded (429)
-        message: Please refresh your device less often
+        title: Aanvraaglimiet overschreden (429)
+        message: Ververs je apparaat minder vaak
       needs_setup:
-        title: Finish setting up %{name}
-        message: Fill in %{fields} at trmnl.com
+        title: Rond het instellen van %{name} af
+        message: Vul %{fields} in op trmnl.com
       redirect_erroring:
-        title: Redirect plugin error
-        message: Please fix the plugin settings to resume
+        title: Fout in redirect-plugin
+        message: Herstel de plugininstellingen om verder te gaan
       refresh_failed:
-        title: Couldn't get an update
-        message: Showing your last screen while we try again
+        title: Update ophalen mislukt
+        message: Je laatste scherm blijft zichtbaar terwijl we het opnieuw proberen
       refreshing:
-        title: Catching you up
-        message: Your screen will update automatically
+        title: We werken je bij
+        message: Je scherm wordt automatisch bijgewerkt
       setup:
-        message: Add this Device ID at trmnl.com/start
+        message: Voeg dit apparaat-ID toe op trmnl.com/start
       technical_difficulties:
-        title: We're having technical difficulties
-        message: Our team is investigating. Scan the QR code for details
+        title: We hebben technische problemen
+        message: Ons team zoekt het uit. Scan de QR-code voor details
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: "%{stat}, laatste %{days} dagen"
+      event_option: 'Gebeurtenis: %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: Betrokken sessies
+        mins_on_page: Min. per sessie
+        new_users: Nieuwe gebruikers
+        pageviews: Paginaweergaven
+        sessions: Sessies
+        visitors: Bezoekers
+      visitors_option: Bezoekers (actieve gebruikers)
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
