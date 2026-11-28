@@ -1,0 +1,9 @@
+# `sv` · web_ui · `account_switches`
+
+[`sv`](../README.md) · [All locales](../../README.md) · 3 of 3 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `account_switches.create.switched` | You're now managing %{name}'s account | English | [line 4568](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/sv.yml#L4568) |
+| `account_switches.revoked` | Your access to that account was removed | English | [line 4569](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/sv.yml#L4569) |
+| `account_switches.own_account_only` | Switch back to your own account first | English | [line 4570](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/sv.yml#L4570) |
